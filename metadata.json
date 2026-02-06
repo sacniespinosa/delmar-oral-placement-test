@@ -1,0 +1,7 @@
+{
+  "name": "Del Mar School of English - Oral Placement Test",
+  "description": "A supportive and adaptive AI-powered oral placement test with an ocean-themed, calm interface to help students find their English level through natural conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
