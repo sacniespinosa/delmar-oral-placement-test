@@ -37,7 +37,11 @@
             0% { background-position-x: 0; }
             100% { background-position-x: 1000px; }
         }
-    </style>
+    </style> #root {
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
 <script type="importmap">
 {
   "imports": {
@@ -49,7 +53,8 @@
 }
 </script>
 </head>
-<body class="ocean-bg h-screen w-screen relative">
+<<body class="ocean-bg w-screen relative min-h-screen">
+">
     <div id="root"></div>
     <div class="wave wave1"></div>
     <div class="wave wave2"></div>
